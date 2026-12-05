@@ -50,7 +50,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled || searchOpen
+        scrolled
           ? 'border-b border-slate-200 bg-white/95 text-slate-900 shadow-sm backdrop-blur-md'
           : 'bg-linear-to-b from-slate-950/70 to-transparent text-white'
       }`}
@@ -66,7 +66,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
             className="flex items-center"
           >
             <img
-              src={scrolled || searchOpen ? '/TK_Const.svg' : '/TK_Const_light.svg'}
+              src={scrolled ? '/TK_Const.svg' : '/TK_Const_light.svg'}
               alt="Talal Kawthar Trading & Business"
               className="h-14 w-auto object-contain transition-all duration-300"
             />
@@ -86,7 +86,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
                     ? 'after:scale-x-100'
                     : 'after:scale-x-0'
                 } ${
-                  scrolled || searchOpen
+                  scrolled
                     ? 'text-slate-700 hover:text-blue-950 after:bg-blue-950'
                     : 'text-white/95 hover:text-white after:bg-orange-400'
                 }`}
@@ -105,7 +105,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
               aria-haspopup="listbox"
               aria-expanded={langOpen}
               className={`inline-flex h-9 min-w-28 items-center justify-between gap-2 rounded border px-3 text-[13px] font-semibold transition focus:outline-none ${
-                scrolled || searchOpen
+                scrolled
                   ? 'border-slate-300 bg-white text-slate-700 hover:border-blue-950'
                   : 'border-white/30 bg-slate-950/50 text-white hover:border-white/60'
               }`}
@@ -128,7 +128,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
               <div
                 role="listbox"
                 className={`absolute left-0 top-full z-50 mt-1.5 w-full overflow-hidden rounded border py-1 shadow-lg rtl:left-auto rtl:right-0 ${
-                  scrolled || searchOpen
+                  scrolled
                     ? 'border-slate-200 bg-white text-slate-800'
                     : 'border-white/30 bg-slate-950/65 text-white backdrop-blur-md'
                 }`}
@@ -141,10 +141,10 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
                   }}
                   className={`block w-full px-3 py-2 text-left text-xs font-semibold transition rtl:text-right ${
                     lang === 'en'
-                      ? scrolled || searchOpen
+                      ? scrolled
                         ? 'bg-blue-950 text-white'
                         : 'bg-white/20 text-white'
-                      : scrolled || searchOpen
+                      : scrolled
                         ? 'hover:bg-slate-100'
                         : 'hover:bg-white/10'
                   }`}
@@ -159,10 +159,10 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
                   }}
                   className={`block w-full px-3 py-2 text-left text-xs font-semibold transition rtl:text-right ${
                     lang === 'ar'
-                      ? scrolled || searchOpen
+                      ? scrolled
                         ? 'bg-blue-950 text-white'
                         : 'bg-white/20 text-white'
-                      : scrolled || searchOpen
+                      : scrolled
                         ? 'hover:bg-slate-100'
                         : 'hover:bg-white/10'
                   }`}
@@ -180,7 +180,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
               onNavigate('/', '#contact');
             }}
             className={`inline-flex h-9 min-w-28 items-center justify-center rounded px-4 text-[13px] font-semibold transition ${
-              scrolled || searchOpen
+              scrolled
                 ? 'border border-blue-950 bg-blue-950 text-white hover:bg-slate-900'
                 : 'border border-white/40 bg-white/10 text-white backdrop-blur-sm hover:bg-white/20'
             }`}
@@ -194,7 +194,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
             aria-label="Toggle search"
             aria-expanded={searchOpen}
             className={`inline-flex h-9 w-9 items-center justify-center rounded transition ${
-              scrolled || searchOpen
+              scrolled
                 ? 'text-slate-700 hover:bg-slate-100 hover:text-blue-950'
                 : 'text-white/95 hover:bg-white/10'
             }`}
@@ -217,7 +217,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
               aria-haspopup="listbox"
               aria-expanded={langOpen}
               className={`inline-flex h-9 items-center gap-1.5 rounded border px-2.5 text-xs font-semibold transition focus:outline-none ${
-                scrolled || searchOpen
+                scrolled
                   ? 'border-slate-300 bg-white text-slate-700'
                   : 'border-white/30 bg-slate-950/50 text-white'
               }`}
@@ -240,7 +240,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
               <div
                 role="listbox"
                 className={`absolute left-0 top-full z-50 mt-1.5 w-full overflow-hidden rounded border py-1 shadow-lg rtl:left-auto rtl:right-0 ${
-                  scrolled || searchOpen
+                  scrolled
                     ? 'border-slate-200 bg-white text-slate-800'
                     : 'border-white/30 bg-slate-950/65 text-white backdrop-blur-md'
                 }`}
@@ -253,10 +253,10 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
                   }}
                   className={`block w-full px-3 py-2 text-left text-xs font-semibold transition rtl:text-right ${
                     lang === 'en'
-                      ? scrolled || searchOpen
+                      ? scrolled
                         ? 'bg-blue-950 text-white'
                         : 'bg-white/20 text-white'
-                      : scrolled || searchOpen
+                      : scrolled
                         ? 'hover:bg-slate-100'
                         : 'hover:bg-white/10'
                   }`}
@@ -271,10 +271,10 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
                   }}
                   className={`block w-full px-3 py-2 text-left text-xs font-semibold transition rtl:text-right ${
                     lang === 'ar'
-                      ? scrolled || searchOpen
+                      ? scrolled
                         ? 'bg-blue-950 text-white'
                         : 'bg-white/20 text-white'
-                      : scrolled || searchOpen
+                      : scrolled
                         ? 'hover:bg-slate-100'
                         : 'hover:bg-white/10'
                   }`}
@@ -292,7 +292,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
             }}
             aria-label="Toggle search"
             className={`rounded border p-2 ${
-              scrolled || searchOpen ? 'border-slate-300 text-slate-700' : 'border-white/30 text-white'
+              scrolled ? 'border-slate-300 text-slate-700' : 'border-white/30 text-white'
             }`}
           >
             <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -310,7 +310,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
               setSearchOpen(false);
             }}
             className={`rounded border p-2 ${
-              scrolled || searchOpen ? 'border-slate-300 text-slate-700' : 'border-white/30 text-white'
+              scrolled ? 'border-slate-300 text-slate-700' : 'border-white/30 text-white'
             }`}
             aria-label="Toggle navigation menu"
             aria-expanded={open}
@@ -323,7 +323,13 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
       </div>
 
       {searchOpen && (
-        <div className="border-t border-slate-200 bg-white px-4 py-4 text-slate-900 shadow-lg sm:px-6 lg:px-8">
+        <div
+          className={`border-t px-4 py-4 shadow-lg backdrop-blur-md sm:px-6 lg:px-8 ${
+            scrolled
+              ? 'border-slate-200 bg-white/95 text-slate-900'
+              : 'border-white/15 bg-slate-950/65 text-white'
+          }`}
+        >
           <div className="mx-auto max-w-3xl">
             <input
               type="search"
@@ -331,10 +337,20 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t.nav.searchPlaceholder}
-              className="w-full rounded border border-slate-300 px-4 py-2.5 text-sm text-slate-900 focus:border-blue-950 focus:outline-none"
+              className={`w-full rounded border px-4 py-2.5 text-sm focus:outline-none ${
+                scrolled
+                  ? 'border-slate-300 bg-white text-slate-900 focus:border-blue-950'
+                  : 'border-white/30 bg-white/10 text-white placeholder:text-white/70 focus:border-orange-400'
+              }`}
             />
             {query.trim() && (
-              <div className="mt-2 divide-y divide-slate-100 rounded border border-slate-200 bg-slate-50">
+              <div
+                className={`mt-2 divide-y rounded border ${
+                  scrolled
+                    ? 'divide-slate-100 border-slate-200 bg-slate-50 text-slate-800'
+                    : 'divide-white/10 border-white/20 bg-slate-950/80 text-white'
+                }`}
+              >
                 {searchItems.length > 0 ? (
                   searchItems.map((item) => (
                     <a
@@ -346,13 +362,19 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
                         setQuery('');
                         onNavigate('/', item.href);
                       }}
-                      className="block px-4 py-2.5 text-sm font-medium text-slate-800 hover:bg-slate-100 hover:text-blue-950"
+                      className={`block px-4 py-2.5 text-sm font-medium transition ${
+                        scrolled
+                          ? 'hover:bg-slate-100 hover:text-blue-950'
+                          : 'hover:bg-white/10 hover:text-orange-300'
+                      }`}
                     >
                       {item.label}
                     </a>
                   ))
                 ) : (
-                  <p className="px-4 py-2.5 text-sm text-slate-500">{t.nav.noResults}</p>
+                  <p className={`px-4 py-2.5 text-sm ${scrolled ? 'text-slate-500' : 'text-white/70'}`}>
+                    {t.nav.noResults}
+                  </p>
                 )}
               </div>
             )}
@@ -377,32 +399,6 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
                 {link.label}
               </a>
             ))}
-            <div className="flex items-center gap-2 border-t border-slate-200 pt-3">
-              <button
-                type="button"
-                onClick={() => {
-                  onChangeLang('en');
-                  setOpen(false);
-                }}
-                className={`flex-1 rounded px-3 py-2 text-xs font-bold ${
-                  lang === 'en' ? 'bg-blue-950 text-white' : 'bg-slate-100 text-slate-700'
-                }`}
-              >
-                English
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  onChangeLang('ar');
-                  setOpen(false);
-                }}
-                className={`flex-1 rounded px-3 py-2 text-xs font-bold ${
-                  lang === 'ar' ? 'bg-blue-950 text-white' : 'bg-slate-100 text-slate-700'
-                }`}
-              >
-                العربية
-              </button>
-            </div>
           </div>
         </nav>
       )}
