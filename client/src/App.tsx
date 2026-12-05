@@ -265,7 +265,7 @@ export default function App() {
 
       {/* Contact (Deep Steel Navy) */}
       <section id="contact" className="bg-[#0F2A4A] py-16 text-white sm:py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+        <div className="mx-auto grid max-w-7xl items-end gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div className="flex flex-col justify-between">
             <div>
               <p className="text-xs font-bold uppercase tracking-widest text-orange-400">
@@ -278,51 +278,92 @@ export default function App() {
                 {t.contactSection.subtitle}
               </p>
 
-              <div className="mt-8 grid gap-4 sm:grid-cols-2">
-                <div className="rounded-xl border border-white/15 bg-white/5 p-4 backdrop-blur-sm">
-                  <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
-                    {t.contactSection.ceoLabel}
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-white">
-                    {t.contactSection.ceoValue}
-                  </p>
+              <div className="mt-8 rounded-2xl border border-white/15 bg-white/5 p-6 backdrop-blur-sm">
+                <div className="grid gap-5 border-b border-white/10 pb-5 sm:grid-cols-2">
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
+                      {t.contactSection.ceoLabel}
+                    </p>
+                    <p className="mt-1 text-base font-bold text-white">
+                      {t.contactSection.ceoValue}
+                    </p>
+                    <p className="mt-0.5 text-xs text-slate-300">Talal Kawthar Trading &amp; Business</p>
+                  </div>
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
+                      {t.contactSection.phoneLabel}
+                    </p>
+                    <a
+                      href="tel:+96895066063"
+                      dir="ltr"
+                      className="mt-1 inline-block text-base font-bold text-white transition hover:text-orange-400"
+                    >
+                      +968 9506 6063
+                    </a>
+                    <p className="mt-0.5 text-xs text-slate-300">Sun – Thu, 8:00 AM – 6:00 PM</p>
+                  </div>
                 </div>
-                <div className="rounded-xl border border-white/15 bg-white/5 p-4 backdrop-blur-sm">
-                  <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
-                    {t.contactSection.phoneLabel}
-                  </p>
-                  <a
-                    href="tel:+96895066063"
-                    dir="ltr"
-                    className="mt-1 inline-block text-sm font-semibold text-white transition hover:text-orange-400"
-                  >
-                    +968 9506 6063
-                  </a>
+
+                <div className="grid gap-5 border-b border-white/10 py-5 sm:grid-cols-2">
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
+                      {t.contactSection.emailLabel}
+                    </p>
+                    <a
+                      href="mailto:karnailsingh1083@gmail.com"
+                      className="mt-1 inline-block break-all text-sm font-semibold text-white transition hover:text-orange-400"
+                    >
+                      karnailsingh1083@gmail.com
+                    </a>
+                  </div>
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
+                      WhatsApp
+                    </p>
+                    <a
+                      href="https://wa.me/916230013209"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      dir="ltr"
+                      className="mt-1 inline-block text-sm font-semibold text-[#25D366] transition hover:underline"
+                    >
+                      +91 62300 13209 &rarr;
+                    </a>
+                  </div>
                 </div>
-                <div className="rounded-xl border border-white/15 bg-white/5 p-4 backdrop-blur-sm">
-                  <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
-                    {t.contactSection.emailLabel}
-                  </p>
-                  <a
-                    href="mailto:karnailsingh1083@gmail.com"
-                    className="mt-1 inline-block text-sm font-semibold text-white transition hover:text-orange-400"
-                  >
-                    karnailsingh1083@gmail.com
-                  </a>
-                </div>
-                <a
-                  href="https://www.google.co.in/maps/place/excellence+offices+Ghala/@23.5865309,58.3688734,17z/data=!3m1!4b1!4m6!3m5!1s0x3e91ff5c723d2a9d:0xd83cc3941a73c620!8m2!3d23.586526!4d58.3714483!16s%2Fg%2F11vhrb7mpy?entry=ttu"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block rounded-xl border border-white/15 bg-white/5 p-4 backdrop-blur-sm transition hover:border-orange-400/60 hover:bg-white/10"
-                >
+
+                <div className="pt-5">
                   <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
                     {t.contactSection.addressLabel}
                   </p>
-                  <p className="mt-1 text-sm text-slate-200 transition group-hover:text-orange-400">
-                    {t.contactSection.addressValue} &rarr;
-                  </p>
-                </a>
+                  <a
+                    href="https://www.google.co.in/maps/place/excellence+offices+Ghala/@23.5865309,58.3688734,17z/data=!3m1!4b1!4m6!3m5!1s0x3e91ff5c723d2a9d:0xd83cc3941a73c620!8m2!3d23.586526!4d58.3714483!16s%2Fg%2F11vhrb7mpy?entry=ttu"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1.5 inline-flex items-start gap-2.5 text-sm text-slate-200 transition hover:text-orange-400"
+                  >
+                    <svg
+                      className="mt-0.5 h-5 w-5 shrink-0 text-orange-400"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth={2}
+                      aria-hidden="true"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"
+                      />
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"
+                      />
+                    </svg>
+                    <span>{t.contactSection.addressValue}</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
