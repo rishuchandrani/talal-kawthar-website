@@ -11,7 +11,7 @@ export function AboutPage({ lang, onNavigate }: AboutPageProps) {
   return (
     <main className="bg-white">
       {/* Page Banner */}
-      <section className="relative flex min-h-[420px] items-end overflow-hidden bg-slate-950 pt-28 pb-16 text-white">
+      <section className="relative flex min-h-105 items-end overflow-hidden bg-slate-950 pt-28 pb-16 text-white">
         <img
           src="/images/wa-5.webp"
           alt={t.aboutSection.heading}
