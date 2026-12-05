@@ -38,6 +38,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
     const onScroll = () => {
       setScrolled(window.scrollY > 40);
       setSearchOpen(false);
+      setOpen(false);
     };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
