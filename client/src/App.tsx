@@ -104,9 +104,9 @@ export default function App() {
           </div>
         </div>
 
-        {/* Bottom-left slide tabs + bottom-right circular Pause/Play (PCL style) */}
-        <div className="relative mx-auto flex w-full max-w-7xl items-center justify-between px-4 pb-8 sm:px-6 lg:px-8">
-          <div className="flex flex-nowrap items-center gap-4 overflow-x-auto whitespace-nowrap sm:gap-10">
+        {/* Bottom-left slide tabs + bottom-right WhatsApp button */}
+        <div className="relative mx-auto flex w-full max-w-7xl items-center justify-between gap-2 px-4 pb-8 sm:px-6 lg:px-8">
+          <div className="flex flex-nowrap items-center gap-3.5 whitespace-nowrap sm:gap-10">
             {t.heroSlides.map((slide, idx) => (
               <button
                 key={slide.tab}
