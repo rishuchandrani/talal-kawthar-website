@@ -20,8 +20,8 @@ export function AboutPage({ lang, onNavigate }: AboutPageProps) {
         <div className="absolute inset-0 bg-linear-to-t from-slate-950/90 via-slate-950/50 to-slate-950/60" />
         <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-4">
-            <span className="inline-block h-0.5 w-8 bg-amber-400" />
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-amber-400">
+            <span className="inline-block h-0.5 w-8 bg-orange-500" />
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-orange-400">
               {t.aboutSection.eyebrow}
             </p>
           </div>
@@ -42,7 +42,7 @@ export function AboutPage({ lang, onNavigate }: AboutPageProps) {
             <ul className="mt-8 space-y-3 text-sm font-medium text-slate-700">
               {t.aboutSection.highlights.map((item) => (
                 <li key={item} className="flex items-start gap-3">
-                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-emerald-700" />
+                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-blue-950" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -51,14 +51,14 @@ export function AboutPage({ lang, onNavigate }: AboutPageProps) {
               <button
                 type="button"
                 onClick={() => onNavigate('/', '#contact')}
-                className="rounded bg-emerald-800 px-6 py-3 text-sm font-semibold text-white transition hover:bg-emerald-900"
+                className="rounded bg-blue-950 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-900"
               >
                 {t.nav.contactUs}
               </button>
               <button
                 type="button"
                 onClick={() => onNavigate('/', '#projects')}
-                className="rounded border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-800 transition hover:border-emerald-800 hover:text-emerald-800"
+                className="rounded border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-800 transition hover:border-blue-950 hover:text-blue-950"
               >
                 {t.nav.projects}
               </button>
@@ -66,7 +66,7 @@ export function AboutPage({ lang, onNavigate }: AboutPageProps) {
           </div>
 
           <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm sm:p-8">
-            <p className="text-xs font-bold uppercase tracking-widest text-emerald-800">
+            <p className="text-xs font-bold uppercase tracking-widest text-orange-500">
               {t.aboutSection.ceoSectionTitle}
             </p>
             <div className="mt-5 flex flex-col items-center gap-6 sm:flex-row sm:items-start">
@@ -79,7 +79,7 @@ export function AboutPage({ lang, onNavigate }: AboutPageProps) {
                 <h2 className="text-xl font-extrabold text-slate-900">
                   {t.aboutSection.ceoName}
                 </h2>
-                <p className="text-sm font-semibold text-emerald-800">{t.aboutSection.ceoRole}</p>
+                <p className="text-sm font-semibold text-blue-950">{t.aboutSection.ceoRole}</p>
                 <blockquote className="mt-4 text-sm italic leading-relaxed text-slate-600">
                   &ldquo;{t.aboutSection.ceoMessage}&rdquo;
                 </blockquote>
@@ -94,7 +94,7 @@ export function AboutPage({ lang, onNavigate }: AboutPageProps) {
         <div className="mx-auto grid max-w-7xl divide-y divide-slate-200 px-4 sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:px-6 lg:px-8">
           {t.stats.map((s) => (
             <div key={s.label} className="py-8 text-center">
-              <div className="text-3xl font-extrabold text-emerald-800">{s.value}</div>
+              <div className="text-3xl font-extrabold text-blue-950">{s.value}</div>
               <div className="mt-1 text-sm font-medium text-slate-600">{s.label}</div>
             </div>
           ))}

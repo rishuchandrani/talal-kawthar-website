@@ -88,7 +88,7 @@ export default function App() {
         <div className="relative mx-auto flex w-full max-w-7xl flex-1 items-end px-4 pb-24 pt-24 sm:items-center sm:px-6 sm:py-16 lg:px-8">
           <div className="max-w-2xl">
             <div className="flex items-center gap-4">
-              <span className="inline-block h-0.5 w-8 bg-amber-400" />
+              <span className="inline-block h-0.5 w-8 bg-orange-500" />
               <p className="text-xs font-bold uppercase tracking-[0.22em] text-slate-100">
                 {activeSlide.eyebrow}
               </p>
@@ -98,7 +98,7 @@ export default function App() {
             </h1>
             <a
               href={activeSlide.href}
-              className="mt-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-white transition hover:text-amber-400"
+              className="mt-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-white transition hover:text-orange-400"
             >
               <span>{activeSlide.cta}</span>
               <span aria-hidden="true">{lang === 'ar' ? '←' : '→'}</span>
@@ -141,7 +141,7 @@ export default function App() {
         <div className="mx-auto grid max-w-7xl divide-y divide-slate-200 px-4 sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:px-6 lg:px-8">
           {t.stats.map((s) => (
             <div key={s.label} className="py-8 text-center">
-              <div className="text-3xl font-extrabold text-emerald-800">{s.value}</div>
+              <div className="text-3xl font-extrabold text-blue-950">{s.value}</div>
               <div className="mt-1 text-sm font-medium text-slate-600">{s.label}</div>
             </div>
           ))}
@@ -152,7 +152,7 @@ export default function App() {
       <section id="services" className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-emerald-800">
+            <p className="text-xs font-bold uppercase tracking-widest text-orange-500">
               {t.servicesSection.eyebrow}
             </p>
             <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
@@ -163,13 +163,13 @@ export default function App() {
             {t.servicesSection.cards.map((s) => (
               <div
                 key={s.title}
-                className="rounded-lg border border-slate-200 bg-white p-7 shadow-sm transition hover:border-emerald-800/40 hover:shadow-md"
+                className="rounded-lg border border-slate-200 bg-white p-7 shadow-sm transition hover:border-blue-950/40 hover:shadow-md"
               >
                 <h3 className="text-lg font-bold text-slate-900">{s.title}</h3>
                 <ul className="mt-4 space-y-2.5 text-sm text-slate-600">
                   {s.items.map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-700" />
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-950" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -184,7 +184,7 @@ export default function App() {
       <section id="projects" className="border-t border-slate-200 bg-slate-50 py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-emerald-800">
+            <p className="text-xs font-bold uppercase tracking-widest text-orange-500">
               {t.projectsSection.eyebrow}
             </p>
             <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
@@ -206,7 +206,7 @@ export default function App() {
                   />
                 </div>
                 <div className="p-5">
-                  <p className="text-xs font-bold uppercase tracking-wider text-emerald-800">
+                  <p className="text-xs font-bold uppercase tracking-wider text-blue-950">
                     {p.client}
                   </p>
                   <h3 className="mt-1 text-base font-bold text-slate-900">{p.title}</h3>
@@ -221,7 +221,7 @@ export default function App() {
       <section id="machinery" className="border-t border-slate-200 bg-white py-16 text-slate-900 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-emerald-800">
+            <p className="text-xs font-bold uppercase tracking-widest text-orange-500">
               {t.machinerySection.eyebrow}
             </p>
             <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
@@ -234,7 +234,7 @@ export default function App() {
               <a
                 key={item}
                 href="#contact"
-                className="group overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:border-emerald-800/40 hover:shadow-md"
+                className="group overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:border-blue-950/40 hover:shadow-md"
               >
                 <div className="overflow-hidden">
                   <img
@@ -245,10 +245,10 @@ export default function App() {
                   />
                 </div>
                 <div className="p-4">
-                  <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-800">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-orange-500">
                     {String(idx + 1).padStart(2, '0')} &bull; {t.machinerySection.categories[idx]}
                   </p>
-                  <h3 className="mt-1 text-base font-bold text-slate-900 transition group-hover:text-emerald-800">
+                  <h3 className="mt-1 text-base font-bold text-slate-900 transition group-hover:text-blue-950">
                     {item}
                   </h3>
                 </div>
@@ -263,7 +263,7 @@ export default function App() {
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div className="flex flex-col justify-between">
             <div>
-              <p className="text-xs font-bold uppercase tracking-widest text-amber-400">
+              <p className="text-xs font-bold uppercase tracking-widest text-orange-400">
                 {t.contactSection.eyebrow}
               </p>
               <h2 className="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
@@ -275,7 +275,7 @@ export default function App() {
 
               <div className="mt-8 grid gap-4 sm:grid-cols-2">
                 <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-4">
-                  <p className="text-xs font-bold uppercase tracking-wider text-amber-400">
+                  <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
                     {t.contactSection.ceoLabel}
                   </p>
                   <p className="mt-1 text-sm font-semibold text-white">
@@ -283,30 +283,30 @@ export default function App() {
                   </p>
                 </div>
                 <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-4">
-                  <p className="text-xs font-bold uppercase tracking-wider text-amber-400">
+                  <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
                     {t.contactSection.phoneLabel}
                   </p>
                   <a
                     href="tel:+96895066063"
                     dir="ltr"
-                    className="mt-1 inline-block text-sm font-semibold text-white transition hover:text-amber-400"
+                    className="mt-1 inline-block text-sm font-semibold text-white transition hover:text-orange-400"
                   >
                     +968 9506 6063
                   </a>
                 </div>
                 <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-4">
-                  <p className="text-xs font-bold uppercase tracking-wider text-amber-400">
+                  <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
                     {t.contactSection.emailLabel}
                   </p>
                   <a
                     href="mailto:karnailsingh1083@gmail.com"
-                    className="mt-1 inline-block text-sm font-semibold text-white transition hover:text-amber-400"
+                    className="mt-1 inline-block text-sm font-semibold text-white transition hover:text-orange-400"
                   >
                     karnailsingh1083@gmail.com
                   </a>
                 </div>
                 <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-4">
-                  <p className="text-xs font-bold uppercase tracking-wider text-amber-400">
+                  <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
                     {t.contactSection.addressLabel}
                   </p>
                   <p className="mt-1 text-sm text-slate-200">{t.contactSection.addressValue}</p>
@@ -335,7 +335,7 @@ export default function App() {
           </div>
 
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-widest text-amber-400">
+            <h3 className="text-xs font-bold uppercase tracking-widest text-orange-400">
               {t.nav.services}
             </h3>
             <ul className="mt-4 space-y-2 text-xs text-slate-400">
@@ -357,7 +357,7 @@ export default function App() {
           </div>
 
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-widest text-amber-400">
+            <h3 className="text-xs font-bold uppercase tracking-widest text-orange-400">
               {t.nav.projects}
             </h3>
             <ul className="mt-4 space-y-2 text-xs text-slate-400">
@@ -392,7 +392,7 @@ export default function App() {
           </div>
 
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-widest text-amber-400">
+            <h3 className="text-xs font-bold uppercase tracking-widest text-orange-400">
               {t.nav.contact}
             </h3>
             <ul className="mt-4 space-y-2 text-xs text-slate-400">

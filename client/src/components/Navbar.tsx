@@ -81,8 +81,8 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
                     : 'after:scale-x-0'
                 } ${
                   scrolled || searchOpen
-                    ? 'text-slate-700 hover:text-emerald-800 after:bg-emerald-800'
-                    : 'text-white/95 hover:text-white after:bg-amber-400'
+                    ? 'text-slate-700 hover:text-blue-950 after:bg-blue-950'
+                    : 'text-white/95 hover:text-white after:bg-orange-400'
                 }`}
               >
                 {link.label}
@@ -99,7 +99,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
               onChange={(e) => onChangeLang(e.target.value as Lang)}
               className={`h-9 min-w-28 cursor-pointer appearance-none rounded border pl-3 pr-8 text-[13px] font-semibold transition focus:outline-none rtl:pl-8 rtl:pr-3 ${
                 scrolled || searchOpen
-                  ? 'border-slate-300 bg-white text-slate-700 hover:border-emerald-800'
+                  ? 'border-slate-300 bg-white text-slate-700 hover:border-blue-950'
                   : 'border-white/30 bg-slate-950/50 text-white hover:border-white/60'
               }`}
             >
@@ -134,7 +134,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
             }}
             className={`inline-flex h-9 min-w-28 items-center justify-center rounded px-4 text-[13px] font-semibold transition ${
               scrolled || searchOpen
-                ? 'border border-emerald-800 bg-emerald-800 text-white hover:bg-emerald-900'
+                ? 'border border-blue-950 bg-blue-950 text-white hover:bg-slate-900'
                 : 'border border-white/40 bg-white/10 text-white backdrop-blur-sm hover:bg-white/20'
             }`}
           >
@@ -151,7 +151,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
             aria-expanded={searchOpen}
             className={`inline-flex h-9 w-9 items-center justify-center rounded transition ${
               scrolled || searchOpen
-                ? 'text-slate-700 hover:bg-slate-100 hover:text-emerald-800'
+                ? 'text-slate-700 hover:bg-slate-100 hover:text-blue-950'
                 : 'text-white/95 hover:bg-white/10'
             }`}
           >
@@ -213,7 +213,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t.nav.searchPlaceholder}
-              className="w-full rounded border border-slate-300 px-4 py-2.5 text-sm text-slate-900 focus:border-emerald-800 focus:outline-none"
+              className="w-full rounded border border-slate-300 px-4 py-2.5 text-sm text-slate-900 focus:border-blue-950 focus:outline-none"
             />
             {query.trim() && (
               <div className="mt-2 divide-y divide-slate-100 rounded border border-slate-200 bg-slate-50">
@@ -228,7 +228,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
                         setQuery('');
                         onNavigate('/', item.href);
                       }}
-                      className="block px-4 py-2.5 text-sm font-medium text-slate-800 hover:bg-emerald-50 hover:text-emerald-900"
+                      className="block px-4 py-2.5 text-sm font-medium text-slate-800 hover:bg-slate-100 hover:text-blue-950"
                     >
                       {item.label}
                     </a>
@@ -267,7 +267,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
                   setOpen(false);
                 }}
                 className={`flex-1 rounded px-3 py-2 text-xs font-bold ${
-                  lang === 'en' ? 'bg-emerald-800 text-white' : 'bg-slate-100 text-slate-700'
+                  lang === 'en' ? 'bg-blue-950 text-white' : 'bg-slate-100 text-slate-700'
                 }`}
               >
                 English
@@ -279,7 +279,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
                   setOpen(false);
                 }}
                 className={`flex-1 rounded px-3 py-2 text-xs font-bold ${
-                  lang === 'ar' ? 'bg-emerald-800 text-white' : 'bg-slate-100 text-slate-700'
+                  lang === 'ar' ? 'bg-blue-950 text-white' : 'bg-slate-100 text-slate-700'
                 }`}
               >
                 العربية

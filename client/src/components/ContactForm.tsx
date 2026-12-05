@@ -66,7 +66,7 @@ export function ContactForm({ lang }: ContactFormProps) {
             maxLength={100}
             value={name}
             onChange={(e) => setName(e.target.value)}
-            className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-amber-500 focus:outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-orange-500 focus:outline-none"
             placeholder={t.namePlaceholder}
           />
         </div>
@@ -82,7 +82,7 @@ export function ContactForm({ lang }: ContactFormProps) {
             maxLength={20}
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-amber-500 focus:outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-orange-500 focus:outline-none"
             placeholder="+968 9506 6063"
           />
         </div>
@@ -100,7 +100,7 @@ export function ContactForm({ lang }: ContactFormProps) {
             maxLength={254}
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-amber-500 focus:outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-orange-500 focus:outline-none"
             placeholder={t.emailPlaceholder}
           />
         </div>
@@ -112,7 +112,7 @@ export function ContactForm({ lang }: ContactFormProps) {
             id="service"
             value={serviceInterest}
             onChange={(e) => setServiceInterest(e.target.value)}
-            className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-amber-500 focus:outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-orange-500 focus:outline-none"
           >
             {SERVICE_ENUM_VALUES.map((val, idx) => (
               <option key={val} value={val}>
@@ -135,7 +135,7 @@ export function ContactForm({ lang }: ContactFormProps) {
           maxLength={2000}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
-          className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-amber-500 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-orange-500 focus:outline-none"
           placeholder={t.messagePlaceholder}
         />
       </div>
@@ -156,7 +156,7 @@ export function ContactForm({ lang }: ContactFormProps) {
       <button
         type="submit"
         disabled={status === 'submitting'}
-        className="w-full rounded-lg bg-amber-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-amber-400 disabled:opacity-50"
+        className="w-full rounded-lg bg-orange-500 px-5 py-3 text-sm font-semibold text-white transition hover:bg-orange-400 disabled:opacity-50"
       >
         {status === 'submitting' ? t.submitting : t.submit}
       </button>
