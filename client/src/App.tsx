@@ -10,7 +10,6 @@ export default function App() {
     window.location.pathname === '/about' ? '/about' : '/'
   );
   const [heroIdx, setHeroIdx] = useState(0);
-  const [playing, setPlaying] = useState(true);
 
   const t = translations[lang];
 
@@ -48,12 +47,11 @@ export default function App() {
   }, [lang]);
 
   useEffect(() => {
-    if (!playing) return;
     const id = setInterval(() => {
       setHeroIdx((prev) => (prev + 1) % t.heroSlides.length);
     }, 6000);
     return () => clearInterval(id);
-  }, [playing, t.heroSlides.length]);
+  }, [t.heroSlides.length]);
 
   const activeSlide = t.heroSlides[heroIdx];
 
@@ -125,14 +123,17 @@ export default function App() {
             ))}
           </div>
 
-          <button
-            type="button"
-            onClick={() => setPlaying((p) => !p)}
-            aria-label={playing ? 'Pause hero slideshow' : 'Play hero slideshow'}
-            className="hidden h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/60 bg-slate-950/40 text-xs font-bold text-white backdrop-blur-sm transition hover:bg-white/20 sm:flex"
+          <a
+            href="https://wa.me/916230013209"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Chat on WhatsApp"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/60 bg-[#25D366] text-white shadow-lg transition hover:scale-105 hover:bg-[#20bd5a]"
           >
-            {playing ? 'II' : '▶'}
-          </button>
+            <svg className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.07c-.24.68-1.41 1.3-1.95 1.38-.51.08-1.16.11-1.88-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.51.3.15.48.13.66-.08.18-.21.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.08.13.08.74-.16 1.42z" />
+            </svg>
+          </a>
         </div>
       </section>
 
