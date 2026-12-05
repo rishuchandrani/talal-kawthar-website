@@ -305,19 +305,19 @@ export default function App() {
                     karnailsingh1083@gmail.com
                   </a>
                 </div>
-                <div className="rounded-xl border border-white/15 bg-white/5 p-4 backdrop-blur-sm">
+                <a
+                  href="https://maps.app.goo.gl/73CXLpaKALGtT3dp7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block rounded-xl border border-white/15 bg-white/5 p-4 backdrop-blur-sm transition hover:border-orange-400/60 hover:bg-white/10"
+                >
                   <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
                     {t.contactSection.addressLabel}
                   </p>
-                  <a
-                    href="https://maps.app.goo.gl/73CXLpaKALGtT3dp7"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-1 inline-block text-sm text-slate-200 transition hover:text-orange-400"
-                  >
+                  <p className="mt-1 text-sm text-slate-200 transition group-hover:text-orange-400">
                     {t.contactSection.addressValue} &rarr;
-                  </a>
-                </div>
+                  </p>
+                </a>
               </div>
             </div>
           </div>

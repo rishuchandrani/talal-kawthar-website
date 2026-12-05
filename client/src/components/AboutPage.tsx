@@ -69,21 +69,14 @@ export function AboutPage({ lang, onNavigate }: AboutPageProps) {
             <p className="text-xs font-bold uppercase tracking-widest text-orange-500">
               {t.aboutSection.ceoSectionTitle}
             </p>
-            <div className="mt-5 flex flex-col items-center gap-6 sm:flex-row sm:items-start">
-              <img
-                src="/images/ceo.png"
-                alt={t.aboutSection.ceoName}
-                className="h-40 w-40 shrink-0 rounded-xl border border-slate-200 bg-white object-cover object-top shadow"
-              />
-              <div>
-                <h2 className="text-xl font-extrabold text-slate-900">
-                  {t.aboutSection.ceoName}
-                </h2>
-                <p className="text-sm font-semibold text-blue-950">{t.aboutSection.ceoRole}</p>
-                <blockquote className="mt-4 text-sm italic leading-relaxed text-slate-600">
-                  &ldquo;{t.aboutSection.ceoMessage}&rdquo;
-                </blockquote>
-              </div>
+            <div className="mt-4">
+              <h2 className="text-xl font-extrabold text-slate-900">
+                {t.aboutSection.ceoName}
+              </h2>
+              <p className="text-sm font-semibold text-blue-950">{t.aboutSection.ceoRole}</p>
+              <blockquote className="mt-4 text-sm italic leading-relaxed text-slate-600">
+                &ldquo;{t.aboutSection.ceoMessage}&rdquo;
+              </blockquote>
             </div>
           </div>
         </div>
