@@ -258,9 +258,9 @@ export default function App() {
         </div>
       </section>
 
-      {/* Contact (Dark) */}
-      <section id="contact" className="bg-slate-950 py-16 text-white sm:py-24">
-        <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+      {/* Contact (Deep Steel Navy) */}
+      <section id="contact" className="bg-[#0F2A4A] py-16 text-white sm:py-24">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div className="flex flex-col justify-between">
             <div>
               <p className="text-xs font-bold uppercase tracking-widest text-orange-400">
@@ -269,12 +269,12 @@ export default function App() {
               <h2 className="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
                 {t.contactSection.heading}
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+              <p className="mt-4 text-sm leading-relaxed text-slate-200 sm:text-base">
                 {t.contactSection.subtitle}
               </p>
 
               <div className="mt-8 grid gap-4 sm:grid-cols-2">
-                <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-4">
+                <div className="rounded-xl border border-white/15 bg-white/5 p-4 backdrop-blur-sm">
                   <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
                     {t.contactSection.ceoLabel}
                   </p>
@@ -282,7 +282,7 @@ export default function App() {
                     {t.contactSection.ceoValue}
                   </p>
                 </div>
-                <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-4">
+                <div className="rounded-xl border border-white/15 bg-white/5 p-4 backdrop-blur-sm">
                   <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
                     {t.contactSection.phoneLabel}
                   </p>
@@ -294,7 +294,7 @@ export default function App() {
                     +968 9506 6063
                   </a>
                 </div>
-                <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-4">
+                <div className="rounded-xl border border-white/15 bg-white/5 p-4 backdrop-blur-sm">
                   <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
                     {t.contactSection.emailLabel}
                   </p>
@@ -305,11 +305,18 @@ export default function App() {
                     karnailsingh1083@gmail.com
                   </a>
                 </div>
-                <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-4">
+                <div className="rounded-xl border border-white/15 bg-white/5 p-4 backdrop-blur-sm">
                   <p className="text-xs font-bold uppercase tracking-wider text-orange-400">
                     {t.contactSection.addressLabel}
                   </p>
-                  <p className="mt-1 text-sm text-slate-200">{t.contactSection.addressValue}</p>
+                  <a
+                    href="https://maps.app.goo.gl/73CXLpaKALGtT3dp7"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 inline-block text-sm text-slate-200 transition hover:text-orange-400"
+                  >
+                    {t.contactSection.addressValue} &rarr;
+                  </a>
                 </div>
               </div>
             </div>
@@ -320,8 +327,8 @@ export default function App() {
         </>
       )}
 
-      {/* Enhanced Footer (Dark) */}
-      <footer className="border-t border-slate-800 bg-slate-950 text-slate-300">
+      {/* Enhanced Footer (Deepest Steel Navy) */}
+      <footer className="border-t border-white/10 bg-[#091B30] text-slate-300">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
           <div>
             <img
@@ -396,7 +403,16 @@ export default function App() {
               {t.nav.contact}
             </h3>
             <ul className="mt-4 space-y-2 text-xs text-slate-400">
-              <li>{t.contactSection.addressValue}</li>
+              <li>
+                <a
+                  href="https://maps.app.goo.gl/73CXLpaKALGtT3dp7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition hover:text-white"
+                >
+                  {t.contactSection.addressValue}
+                </a>
+              </li>
               <li dir="ltr" className="inline-block">
                 +968 9506 6063
               </li>
