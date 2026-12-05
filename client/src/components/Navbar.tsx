@@ -11,6 +11,7 @@ interface NavbarProps {
 export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarProps) {
   const [open, setOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [langOpen, setLangOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [scrolled, setScrolled] = useState(false);
   const t = translations[lang];
@@ -39,6 +40,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
       setScrolled(window.scrollY > 40);
       setSearchOpen(false);
       setOpen(false);
+      setLangOpen(false);
     };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -97,37 +99,78 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
 
         <div className="hidden items-center gap-4 md:flex">
           <div className="relative">
-            <select
-              id="lang-select"
-              value={lang}
-              onChange={(e) => onChangeLang(e.target.value as Lang)}
-              className={`h-9 min-w-28 cursor-pointer appearance-none rounded border pl-3 pr-8 text-[13px] font-semibold transition focus:outline-none rtl:pl-8 rtl:pr-3 ${
+            <button
+              type="button"
+              onClick={() => setLangOpen((p) => !p)}
+              aria-haspopup="listbox"
+              aria-expanded={langOpen}
+              className={`inline-flex h-9 min-w-28 items-center justify-between gap-2 rounded border px-3 text-[13px] font-semibold transition focus:outline-none ${
                 scrolled || searchOpen
                   ? 'border-slate-300 bg-white text-slate-700 hover:border-blue-950'
                   : 'border-white/30 bg-slate-950/50 text-white hover:border-white/60'
               }`}
             >
-              <option value="en" className="text-slate-900">
-                English
-              </option>
-              <option value="ar" className="text-slate-900">
-                العربية
-              </option>
-            </select>
-            <svg
-              className={`pointer-events-none absolute right-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 rtl:left-2.5 rtl:right-auto ${
-                scrolled || searchOpen ? 'text-slate-600' : 'text-white/80'
-              }`}
-              viewBox="0 0 20 20"
-              fill="currentColor"
-              aria-hidden="true"
-            >
-              <path
-                fillRule="evenodd"
-                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
-                clipRule="evenodd"
-              />
-            </svg>
+              <span>{lang === 'en' ? 'English' : 'العربية'}</span>
+              <svg
+                className={`h-3.5 w-3.5 transition-transform ${langOpen ? 'rotate-180' : ''}`}
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  fillRule="evenodd"
+                  d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                  clipRule="evenodd"
+                />
+              </svg>
+            </button>
+            {langOpen && (
+              <div
+                role="listbox"
+                className={`absolute left-0 top-full z-50 mt-1.5 w-full overflow-hidden rounded border py-1 shadow-lg rtl:left-auto rtl:right-0 ${
+                  scrolled || searchOpen
+                    ? 'border-slate-200 bg-white text-slate-800'
+                    : 'border-white/30 bg-slate-950/65 text-white backdrop-blur-md'
+                }`}
+              >
+                <button
+                  type="button"
+                  onClick={() => {
+                    onChangeLang('en');
+                    setLangOpen(false);
+                  }}
+                  className={`block w-full px-3 py-2 text-left text-xs font-semibold transition rtl:text-right ${
+                    lang === 'en'
+                      ? scrolled || searchOpen
+                        ? 'bg-blue-950 text-white'
+                        : 'bg-white/20 text-white'
+                      : scrolled || searchOpen
+                        ? 'hover:bg-slate-100'
+                        : 'hover:bg-white/10'
+                  }`}
+                >
+                  English
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    onChangeLang('ar');
+                    setLangOpen(false);
+                  }}
+                  className={`block w-full px-3 py-2 text-left text-xs font-semibold transition rtl:text-right ${
+                    lang === 'ar'
+                      ? scrolled || searchOpen
+                        ? 'bg-blue-950 text-white'
+                        : 'bg-white/20 text-white'
+                      : scrolled || searchOpen
+                        ? 'hover:bg-slate-100'
+                        : 'hover:bg-white/10'
+                  }`}
+                >
+                  العربية
+                </button>
+              </div>
+            )}
           </div>
 
           <a
@@ -167,6 +210,80 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
         </div>
 
         <div className="flex items-center gap-2 md:hidden">
+          <div className="relative">
+            <button
+              type="button"
+              onClick={() => setLangOpen((p) => !p)}
+              aria-haspopup="listbox"
+              aria-expanded={langOpen}
+              className={`inline-flex h-9 items-center gap-1.5 rounded border px-2.5 text-xs font-semibold transition focus:outline-none ${
+                scrolled || searchOpen
+                  ? 'border-slate-300 bg-white text-slate-700'
+                  : 'border-white/30 bg-slate-950/50 text-white'
+              }`}
+            >
+              <span>{lang === 'en' ? 'English' : 'العربية'}</span>
+              <svg
+                className={`h-3.5 w-3.5 transition-transform ${langOpen ? 'rotate-180' : ''}`}
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  fillRule="evenodd"
+                  d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                  clipRule="evenodd"
+                />
+              </svg>
+            </button>
+            {langOpen && (
+              <div
+                role="listbox"
+                className={`absolute left-0 top-full z-50 mt-1.5 w-full overflow-hidden rounded border py-1 shadow-lg rtl:left-auto rtl:right-0 ${
+                  scrolled || searchOpen
+                    ? 'border-slate-200 bg-white text-slate-800'
+                    : 'border-white/30 bg-slate-950/65 text-white backdrop-blur-md'
+                }`}
+              >
+                <button
+                  type="button"
+                  onClick={() => {
+                    onChangeLang('en');
+                    setLangOpen(false);
+                  }}
+                  className={`block w-full px-3 py-2 text-left text-xs font-semibold transition rtl:text-right ${
+                    lang === 'en'
+                      ? scrolled || searchOpen
+                        ? 'bg-blue-950 text-white'
+                        : 'bg-white/20 text-white'
+                      : scrolled || searchOpen
+                        ? 'hover:bg-slate-100'
+                        : 'hover:bg-white/10'
+                  }`}
+                >
+                  English
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    onChangeLang('ar');
+                    setLangOpen(false);
+                  }}
+                  className={`block w-full px-3 py-2 text-left text-xs font-semibold transition rtl:text-right ${
+                    lang === 'ar'
+                      ? scrolled || searchOpen
+                        ? 'bg-blue-950 text-white'
+                        : 'bg-white/20 text-white'
+                      : scrolled || searchOpen
+                        ? 'hover:bg-slate-100'
+                        : 'hover:bg-white/10'
+                  }`}
+                >
+                  العربية
+                </button>
+              </div>
+            )}
+          </div>
           <button
             type="button"
             onClick={() => {
