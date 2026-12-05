@@ -61,6 +61,7 @@ export function ContactForm({ lang }: ContactFormProps) {
           <input
             id="name"
             type="text"
+            autoComplete="name"
             required
             minLength={2}
             maxLength={100}
@@ -77,6 +78,7 @@ export function ContactForm({ lang }: ContactFormProps) {
           <input
             id="phone"
             type="tel"
+            autoComplete="tel"
             required
             minLength={7}
             maxLength={20}
@@ -96,6 +98,7 @@ export function ContactForm({ lang }: ContactFormProps) {
           <input
             id="email"
             type="email"
+            autoComplete="email"
             required
             maxLength={254}
             value={email}
