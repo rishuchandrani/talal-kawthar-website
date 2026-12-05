@@ -28,7 +28,8 @@ export const translations = {
         cta: 'EXPLORE OUR WORK',
         href: '#projects',
         tab: 'Mechanical & Pipeline',
-        img: '/images/wa-2.webp',
+        img: '/images/wa-2.webp?v=4k',
+        mobileImg: '/images/wa-2-mobile.webp?v=4k',
       },
       {
         eyebrow: 'INFRASTRUCTURE',
@@ -36,7 +37,8 @@ export const translations = {
         cta: 'VIEW SERVICES',
         href: '#services',
         tab: 'Civil & Infrastructure',
-        img: '/images/wa-3.webp',
+        img: '/images/wa-3.webp?v=4k',
+        mobileImg: '/images/wa-3-mobile.webp?v=4k',
       },
       {
         eyebrow: 'TURNKEY DELIVERY',
@@ -44,7 +46,8 @@ export const translations = {
         cta: 'PARTNER WITH US',
         href: '#contact',
         tab: 'Building & Fleet',
-        img: '/images/wa-4.webp',
+        img: '/images/wa-4.webp?v=4k',
+        mobileImg: '/images/wa-4-mobile.webp?v=4k',
       },
     ],
     stats: [
@@ -235,7 +238,8 @@ export const translations = {
         cta: 'استكشف أعمالنا',
         href: '#projects',
         tab: 'الأعمال الميكانيكية والأنابيب',
-        img: '/images/wa-2.webp',
+        img: '/images/wa-2.webp?v=4k',
+        mobileImg: '/images/wa-2-mobile.webp?v=4k',
       },
       {
         eyebrow: 'البنية التحتية',
@@ -243,7 +247,8 @@ export const translations = {
         cta: 'عرض الخدمات',
         href: '#services',
         tab: 'الأعمال المدنية والبنية التحتية',
-        img: '/images/wa-3.webp',
+        img: '/images/wa-3.webp?v=4k',
+        mobileImg: '/images/wa-3-mobile.webp?v=4k',
       },
       {
         eyebrow: 'تنفيذ متكامل',
@@ -251,7 +256,8 @@ export const translations = {
         cta: 'تعاون معنا',
         href: '#contact',
         tab: 'المباني والمعدات الثقيلة',
-        img: '/images/wa-4.webp',
+        img: '/images/wa-4.webp?v=4k',
+        mobileImg: '/images/wa-4-mobile.webp?v=4k',
       },
     ],
     stats: [

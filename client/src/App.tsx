@@ -69,17 +69,19 @@ export default function App() {
       {/* Full-bleed Editorial Hero matching pcl.com/ca/en */}
       <section className="relative flex min-h-screen flex-col justify-between overflow-hidden bg-slate-950 pt-24 text-white">
         {t.heroSlides.map((slide, idx) => (
-          <img
-            key={slide.img}
-            src={slide.img}
-            alt={slide.tab}
-            loading={idx === 0 ? 'eager' : 'lazy'}
-            fetchPriority={idx === 0 ? 'high' : 'low'}
-            decoding="async"
-            className={`animate-kenburns absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${
-              idx === heroIdx ? 'opacity-85' : 'opacity-0'
-            }`}
-          />
+          <picture key={slide.img}>
+            <source media="(max-width: 767px)" srcSet={slide.mobileImg} />
+            <img
+              src={slide.img}
+              alt={slide.tab}
+              loading={idx === 0 ? 'eager' : 'lazy'}
+              fetchPriority={idx === 0 ? 'high' : 'low'}
+              decoding="async"
+              className={`animate-kenburns absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${
+                idx === heroIdx ? 'opacity-85' : 'opacity-0'
+              }`}
+            />
+          </picture>
         ))}
         <div className="absolute inset-0 bg-linear-to-r from-slate-950/80 via-slate-950/35 to-transparent" />
         <div className="absolute inset-0 bg-linear-to-t from-slate-950/75 via-transparent to-slate-950/40" />

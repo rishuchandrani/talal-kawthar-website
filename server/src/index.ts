@@ -3,7 +3,7 @@ import { createApp } from './app.js';
 import { connectDb } from './db.js';
 
 const app = createApp();
-const port = Number(process.env.PORT) || 5000;
+const port = Number(process.env.PORT) || 5001;
 
 void connectDb();
 
