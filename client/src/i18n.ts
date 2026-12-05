@@ -51,9 +51,21 @@ export const translations = {
       },
     ],
     stats: [
-      { value: '4+', label: 'Core Engineering Divisions' },
-      { value: 'PDO', label: 'Specified Fleet & Machinery' },
-      { value: 'Oman', label: 'Oil, Gas & Infrastructure Reach' },
+      {
+        value: '4+',
+        label: 'Core Engineering Divisions',
+        detail: 'Civil, Mechanical, Pipeline & Building Works',
+      },
+      {
+        value: 'PDO',
+        label: 'Specified Fleet & Machinery',
+        detail: 'Tippers, Tankers, Trailers, Excavators & HIAB',
+      },
+      {
+        value: 'Oman',
+        label: 'Oil, Gas & Infrastructure Reach',
+        detail: 'Bahja, Rima, Yibal, Qarn Al Alam & Lekhwair',
+      },
     ],
     aboutSection: {
       eyebrow: 'Who We Are',
@@ -261,9 +273,21 @@ export const translations = {
       },
     ],
     stats: [
-      { value: '+4', label: 'أقسام هندسية متخصصة' },
-      { value: 'PDO', label: 'أسطول ومعدات مطابقة للمواصفات' },
-      { value: 'عُمان', label: 'انتشار في قطاع النفط والغاز والبنية التحتية' },
+      {
+        value: '+4',
+        label: 'أقسام هندسية متخصصة',
+        detail: 'الأعمال المدنية والميكانيكية والأنابيب والمباني',
+      },
+      {
+        value: 'PDO',
+        label: 'أسطول ومعدات مطابقة للمواصفات',
+        detail: 'قلابات وصهاريج ومقطورات وحفارات ورافعات HIAB',
+      },
+      {
+        value: 'عُمان',
+        label: 'انتشار في قطاع النفط والغاز والبنية التحتية',
+        detail: 'بهجة وريما وجبال وقرن العلم والخوير',
+      },
     ],
     aboutSection: {
       eyebrow: 'من نحن',

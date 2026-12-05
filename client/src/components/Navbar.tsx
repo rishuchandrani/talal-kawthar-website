@@ -35,7 +35,10 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
   }, [query, t]);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
+    const onScroll = () => {
+      setScrolled(window.scrollY > 40);
+      setSearchOpen(false);
+    };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
@@ -143,10 +146,7 @@ export function Navbar({ lang, onChangeLang, currentPath, onNavigate }: NavbarPr
 
           <button
             type="button"
-            onClick={() => {
-              setSearchOpen((prev) => !prev);
-              setQuery('');
-            }}
+            onClick={() => setSearchOpen((prev) => !prev)}
             aria-label="Toggle search"
             aria-expanded={searchOpen}
             className={`inline-flex h-9 w-9 items-center justify-center rounded transition ${

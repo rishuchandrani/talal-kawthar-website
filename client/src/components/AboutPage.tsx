@@ -83,12 +83,16 @@ export function AboutPage({ lang, onNavigate }: AboutPageProps) {
       </section>
 
       {/* Stats Bar */}
-      <section className="border-t border-slate-200 bg-slate-50">
-        <div className="mx-auto grid max-w-7xl divide-y divide-slate-200 px-4 sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:px-6 lg:px-8">
+      <section className="border-t border-slate-200 bg-slate-50 py-8 sm:py-10">
+        <div className="mx-auto grid max-w-7xl gap-4 px-4 sm:grid-cols-3 sm:gap-6 sm:px-6 lg:px-8">
           {t.stats.map((s) => (
-            <div key={s.label} className="py-8 text-center">
+            <div
+              key={s.label}
+              className="rounded-lg border border-slate-200 border-t-2 border-t-orange-500 bg-white p-5 shadow-sm"
+            >
               <div className="text-3xl font-extrabold text-blue-950">{s.value}</div>
-              <div className="mt-1 text-sm font-medium text-slate-600">{s.label}</div>
+              <div className="mt-1 text-sm font-bold text-slate-900">{s.label}</div>
+              <p className="mt-1 text-xs leading-relaxed text-slate-600">{s.detail}</p>
             </div>
           ))}
         </div>

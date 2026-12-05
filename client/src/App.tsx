@@ -137,12 +137,16 @@ export default function App() {
       </section>
 
       {/* Stats Bar */}
-      <section className="border-b border-slate-200 bg-slate-50">
-        <div className="mx-auto grid max-w-7xl divide-y divide-slate-200 px-4 sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:px-6 lg:px-8">
+      <section className="border-b border-slate-200 bg-slate-50 py-8 sm:py-10">
+        <div className="mx-auto grid max-w-7xl gap-4 px-4 sm:grid-cols-3 sm:gap-6 sm:px-6 lg:px-8">
           {t.stats.map((s) => (
-            <div key={s.label} className="py-8 text-center">
+            <div
+              key={s.label}
+              className="rounded-lg border border-slate-200 border-t-2 border-t-orange-500 bg-white p-5 shadow-sm"
+            >
               <div className="text-3xl font-extrabold text-blue-950">{s.value}</div>
-              <div className="mt-1 text-sm font-medium text-slate-600">{s.label}</div>
+              <div className="mt-1 text-sm font-bold text-slate-900">{s.label}</div>
+              <p className="mt-1 text-xs leading-relaxed text-slate-600">{s.detail}</p>
             </div>
           ))}
         </div>
@@ -306,7 +310,7 @@ export default function App() {
                   </a>
                 </div>
                 <a
-                  href="https://maps.app.goo.gl/73CXLpaKALGtT3dp7"
+                  href="https://www.google.co.in/maps/place/excellence+offices+Ghala/@23.5865309,58.3688734,17z/data=!3m1!4b1!4m6!3m5!1s0x3e91ff5c723d2a9d:0xd83cc3941a73c620!8m2!3d23.586526!4d58.3714483!16s%2Fg%2F11vhrb7mpy?entry=ttu"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block rounded-xl border border-white/15 bg-white/5 p-4 backdrop-blur-sm transition hover:border-orange-400/60 hover:bg-white/10"
@@ -329,8 +333,8 @@ export default function App() {
 
       {/* Enhanced Footer (Deepest Steel Navy) */}
       <footer className="border-t border-white/10 bg-[#091B30] text-slate-300">
-        <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
-          <div>
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-4 py-10 sm:gap-8 sm:px-6 sm:py-14 lg:grid-cols-4 lg:gap-10 lg:px-8">
+          <div className="col-span-2 lg:col-span-1">
             <img
               src="/TK_Const_light.svg"
               alt="Talal Kawthar Trading & Business"
@@ -398,14 +402,14 @@ export default function App() {
             </ul>
           </div>
 
-          <div>
+          <div className="col-span-2 lg:col-span-1">
             <h3 className="text-xs font-bold uppercase tracking-widest text-orange-400">
               {t.nav.contact}
             </h3>
             <ul className="mt-4 space-y-2 text-xs text-slate-400">
               <li>
                 <a
-                  href="https://maps.app.goo.gl/73CXLpaKALGtT3dp7"
+                  href="https://www.google.co.in/maps/place/excellence+offices+Ghala/@23.5865309,58.3688734,17z/data=!3m1!4b1!4m6!3m5!1s0x3e91ff5c723d2a9d:0xd83cc3941a73c620!8m2!3d23.586526!4d58.3714483!16s%2Fg%2F11vhrb7mpy?entry=ttu"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="transition hover:text-white"
